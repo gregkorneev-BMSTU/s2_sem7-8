@@ -136,21 +136,6 @@ IPending
 
 ## Сборка и запуск
 
-После переноса проект собирается из корня репозитория:
-
 ```bash
-cmake -B build
-cmake --build build
-```
-
-Запуск демонстрации семинара 6:
-
-```bash
-./build/project_bank
-```
-
-Запуск демонстрации метрик семинара 7-8:
-
-```bash
-./build/sem7_8_metrics_demo
+rm -rf build && cmake -B build && cmake --build build && ./build/sem7_8_metrics_demo
 ```
